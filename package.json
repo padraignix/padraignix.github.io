@@ -30,10 +30,10 @@
     "bootstrap": "^5.3.9"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.2",
-    "@babel/plugin-transform-class-properties": "^8.0.1",
-    "@babel/plugin-transform-private-methods": "^8.0.1",
-    "@babel/preset-env": "^8.0.7",
+    "@babel/core": "^7.29.17",
+    "@babel/plugin-transform-class-properties": "^7.29.17",
+    "@babel/plugin-transform-private-methods": "^7.29.17",
+    "@babel/preset-env": "^7.29.17",
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
     "@eslint/js": "^10.0.1",
