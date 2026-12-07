@@ -10,7 +10,10 @@
     "value-no-vendor-prefix": null,
     "selector-not-notation": "simple",
     "color-hex-length": "long",
-    "declaration-block-single-line-max-declarations": 3,
+    "selector-type-no-unknown": [
+      true,
+      { "ignore": ["custom-elements"], "ignoreTypes": ["from", "to"] }
+    ],
     "scss/operator-no-newline-after": null,
     "rule-empty-line-before": [
       "always",
